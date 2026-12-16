@@ -14,6 +14,10 @@ How many of the btree query files results matched (using the check-btree-search.
 
 How many of the database query files results matched (using the check-db-search.sh script)?
 
+# Cache notes
+The Cache from project 1 should have bene converted to using a LinkedHashMap. Show how the cache
+improves runtime by comparing with and without the cache for a few BTree creates. Include the
+runtime results in this section.
 
 # AWS Notes
 Brief reflection on your experience with running your code on AWS.
